@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rebeccapurple;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+}
+
+input {
+  max-width: 100%;
+  width: 600px;
+  padding: 20px ;
+  background-color: #4c2885;
+  color: #fff;
+  border-radius: 10px;
+  border: none;
+  font-size: 25px;
+}
+
+input:focus {
+  outline: none;
+}
+
+
+.searchRes{
+  width: 600px;
+  max-width: 100%;
+  margin-top: 20px;
+  padding: 20px 10px;
+  background-color: #4c2885;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.searchRes img {
+  max-width: 100%;
+  width: 300px;
+}
+
+.searchRes .content h3{ 
+  color: #fff;
+  font-weight: bold;
+  font-size: 35px;
+  line-height: 0;
+  }
+
+.searchRes .content .desc {
+  padding: 5px;
+  color: #fff;
+  font-size: 15px;
+} 
+
+.searchRes .content .follwers {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  
+} 
+
+.searchRes .content .follwers .box .number{
+  font-size: 15px;
+  font-weight: normal;
+}
+.searchRes .content .follwers .box .word{
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.searchRes .content .repos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.repos a { 
+  display: block;
+  text-decoration: none;
+  color: #fff;
+  background-color: lightseagreen;
+  font-size: 12px;
+  font-weight: normal;
+  padding: 7px;
+  border-radius: 5px;
+}
+
+
