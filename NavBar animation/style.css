@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css?family=Muli&display=swap');
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+  font-family: 'Muli', sans-serif;
+
+}
+.container{ 
+  max-width: 100%;
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+}
+
+
+.white{ 
+  max-width: 100%;
+  width: 100%;
+  background-color: #eafbff;
+  min-height: 50vh;
+}
+nav{
+  width: 350px;
+  position:absolute;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 50px 30px 20px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: all 0.3s;
+}
+ul {
+  position: absolute;
+  width: 300px;
+  right: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  list-style: none;
+  transition: all 0.3s;
+}
+ul li a {
+  text-decoration: none;
+  display: block;
+  color : #000;
+}
+.blue {
+  max-width: 100%;
+  width: 100%;
+  background-color: #5290f9;
+  min-height: 50vh;
+
+}
+button{ 
+  position: absolute;
+  right: 0;
+  padding: 15px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s;
+}
+button .line {
+  width: 20px;
+  height: 2px;
+  background-color: #5995f9;
+  transition: all 0.9s;
+  
+}
+.line.line1 {
+  transform: translate(3px, 0px) rotate(46deg);
+} 
+.line.line2 {
+  transform: translate(2px, -2px) rotate(-46deg);
+} 
+nav.change {
+   width: 40px;
+}
+nav.change ul {
+  width: 0;
+  right: -152px;
+  pointer-events: none;
+  opacity: 0;
+}
+
+nav.change button{ 
+  right: 11px;
+}
+
+nav.change button .line {
+      transform: translate(0, 0);
+      margin-bottom: 5px;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+    integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog=="
+    crossorigin="anonymous" />
+  <title>Rotating Navigation</title>
+<style>
+  * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #755aed;
+}
+
+.search {
+  max-width: 100%;
+  width: 300px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  transition: width 0.3s ease-in-out; 
+}
+
+.search.box-crash {
+  width: 60px; 
+}
+
+input {
+  padding: 20px;
+  width: 100%;
+  border: none;
+  transition: width 0.3s ease-in-out;
+}
+
+input.input-crash {
+  width: 0; 
+ 
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  
+  position: relative;
+}
+
+i {
+  font-weight: 900;
+  padding-right: 13px;
+  font-size: 23px;
+  display: inline-flex;
+  justify-content: center;
+  transition: margin-right 0.3s ease-in-out; 
+}
+
+i.m-r {
+  position: absolute;
+  top: -10px;
+  right: 8px;
+  margin-right: -23px; 
+}
+
+</style>
+
+</head>
+
+<body>
+  <div class="search">
+    <input type="text" placeholder="Enter AnyThing you are a man! 😒" />
+    <button>
+      <i class="fas fa-search"></i>
+    </button>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

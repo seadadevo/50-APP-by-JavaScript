@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+      integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog=="
+      crossorigin="anonymous"
+    />
+    <title>Movie App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #22254b;
+        min-height: 100vh;
+        font-family: sans-serif;
+      }
+      .card {
+    transition: bottom 0.3s ease;
+}
+.movie:hover .card {
+    bottom: 0;
+}
+    </style>
+  </head>
+
+  <body>
+    <header
+      class="bg-[#373b69] p-[20px] flex items-center justify-between"
+    >
+      <div class="text-[#22254b] text-2xl font-semibold">
+        <a href="/" class="block"
+          ><span class="text-[30px] font-bold text-[#FFD700]">B</span>est
+          <span class="text-[#FFD700] font-bold text-[30px]">M</span>ovies</a
+        >
+      </div>
+      <input
+        class="rounded-[50px] bg-transparent border border-[#22254b] border-2 outline-none 
+        p-[10px] max-w-full w-[150px] text-[#fff] md:w-[270px]
+        placeholder-[#7378c5] focus:bg-[#22254b] focus:placeholder-[#373b69]
+        transition-all"
+        type="text"
+        placeholder="Search"
+      />
+    </header>
+
+    
+      <div class="container 2xl:w-[1300px] text-[#fff] text-[22px] font-bold grid grid-cols-1 gap-4 p-[20px] md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 "></div>
+      
+     
+    <script src="script.js"></script>
+  </body>
+</html>
